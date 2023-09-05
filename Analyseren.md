@@ -8,3 +8,8 @@ Prismic.io is een headless CMS, CMS staat voor Content Management System. Als ik
 
 ## Svelte
 
+Svelte is een manier om interface componenten te schrijven (verschillende onderdelen van een pagina). De Svelte compiler veranderd de componenten in JavaScript die vervolgens de HTML en CSS kan renderen.
+
+## Sveltekit
+
+Sveltekit is een framework.

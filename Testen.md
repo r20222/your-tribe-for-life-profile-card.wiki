@@ -11,3 +11,12 @@ Na wat dingen te hebben verbeterd ben ik van 36 naar nog maar 15 verbeterpunten 
 Dat een popover niet gebruikt zou mogen worden op een button klopt volgens mij niet. Ik denk dat dit hier staat omdat de popover nogal een nieuwe techniek is.
 
 Bekijk hier een blog van Una Kravetz over de popover: [popover api](https://developer.chrome.com/blog/introducing-popover-api/)
+
+
+## Lighthouse desktop 
+
+Uit de lighthouse desktop test kwam de volgende score:
+
+![image](https://github.com/r20222/your-tribe-for-life-profile-card/assets/101579892/33c3a617-919a-4f83-b0f9-c49e0993d03e)
+![image](https://github.com/r20222/your-tribe-for-life-profile-card/assets/101579892/e54e45cd-b455-43d7-8ea4-63ba1a9d828a)
+![image](https://github.com/r20222/your-tribe-for-life-profile-card/assets/101579892/9e6d4278-c609-47f9-ade1-e0cd38a9d606)

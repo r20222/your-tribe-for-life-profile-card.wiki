@@ -61,7 +61,36 @@ Om de slicemachine te installeren. Bekijk hieronder de slicemachine:
 ![image](https://github.com/r20222/your-tribe-for-life-profile-card/assets/101579892/1ca7d226-05d2-4b83-85be-87b7f8e893f2)
 
 
+### Inladen prismic data
 
+In de routes maak je een bestand genaamd +page.server.js en daarin zet je de volgende code om de data op te halen:
+
+```JS
+import { createClient } from "$lib/prismicio"
+
+export async function load({fetch, request}){
+    const client = createClient({fetch, request})
+
+    const document = await client.getByUID('homepage', 'page', {'fetchLinks': ['homepage.content', 'homepage.title', 'homepage.image', 'homepage.slices']})
+
+    return document.data
+}
+```
+
+Vervolgens zet je in de +page.svelte:
+
+```HTML
+<script>
+    export let data
+</script>
+
+<section class="top-mobile">
+    <h1>{data.title}</h1>
+    <p>{data.intro}</p>
+</section>
+```
+
+Hierdoor komt de data op de pagina.
 
 
 
